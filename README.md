@@ -1,0 +1,1 @@
+This is code that was created to automate the process of pulling data from waivers completed for my school club. It cleans the information and outputs it into a csv. The document has been annotated with the goal of informing a user that does not know code. 
